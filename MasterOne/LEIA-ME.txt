@@ -1,0 +1,12 @@
+MASTER ONE - VST3 de masterizacao (JUCE)
+
+5 knobs (Graves, Brilho, Punch, Largura, Volume), 60 presets (20 estilos x 3 intensidades),
+A/B, Bypass, espectro antes/depois e medidores. Limiter de saida em -0.3 dB.
+
+COMO INSTALAR NO WINDOWS
+Opcao 1 (local): instale Visual Studio 2022 (C++ desktop) + CMake, de dois cliques em build_windows.bat
+  (como Administrador). Depois, no FL Studio: Options > Manage plugins > Find installed plugins.
+Opcao 2 (sem instalar nada): suba esta pasta num repositorio do GitHub; a aba Actions compila
+  e gera o Master One.vst3 para baixar. Copie para C:\Program Files\Common Files\VST3\
+
+OBS: o botao de medidor mostra RMS, nao LUFS oficial.
